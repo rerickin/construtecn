@@ -462,6 +462,23 @@
   .site.ip .bld.drill .wheels,.site.ip .bld.drill .soil,.site.ip .bld.drill .hole,.site.ip .bld.drill .auger,.site.ip .bld.drill .dust{opacity:0;transition:opacity .5s ease .8s,transform 1.6s cubic-bezier(.22,1,.36,1)}
   .site.ip.ip-go .bld.drill .wheels,.site.ip.ip-go .bld.drill .soil,.site.ip.ip-go .bld.drill .hole,.site.ip.ip-go .bld.drill .auger,.site.ip.ip-go .bld.drill .dust{opacity:1}
   @media (prefers-reduced-motion:reduce){.bld.drill .auger__bit,.bld.drill .helix,.bld.drill .dust circle{animation:none}}
+
+  /* menu mobile: acima de todo o conteúdo do hero + botão vira X */
+  .bar{position:relative;z-index:50}
+  .burger{position:relative;z-index:60}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  @media (max-width:820px){.nav{background:#09090a}}
+
+  /* ajustes mobile */
+  @media (max-width:560px){
+    .eyebrow{font-size:11px;letter-spacing:.22em;gap:10px;white-space:nowrap}
+    .eyebrow .rule{width:24px}
+    .reserva__meta{justify-content:center;gap:8px 12px;font-size:13px}
+    .reserva__kick{font-size:10.5px;letter-spacing:.24em}
+    .reserva__brand .seal{top:-8%;right:-10%;width:84px}
+  }
   </style>
 </head>
 <body>
